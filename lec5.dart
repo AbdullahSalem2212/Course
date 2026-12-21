@@ -23,32 +23,31 @@ void main() {
   print(numbers.toList().isNotEmpty ? numbers.toList() : "wong");
 
   //task 3
-  Map<String, double>? product;
-  product = {"laptop": 15000.00, "pc": 20000.00, "keyboard": 200.00};
-  print(product);
-  print(product["laptop"]);
-  print(product["mouse"] ?? 0.0);
+  Map<String, double>? products;
+  products = {"laptop": 15000.00, "pc": 20000.00, "keyboard": 200.00};
+  print(products);
+  print(products.keys);
 
   //task4
-  greetUser("Ahamed");
-  greetUser("sara");
-  greetUser();
+  greetUser(name: "Ahamed");
+  greetUser(name: "sara");
+  greetUser(name: null);
 
   //task 5
-  print(calculateAge(1961));
-  print(calculateAge(2002));
-  print(calculateAge());
+  print(calculateAge(year: 1961));
+  print(calculateAge(year: 2002));
+  print(calculateAge(year: null));
 }
 
-void greetUser([String? name]) {
+void greetUser({required String? name}) {
   print("Hello ${name ?? "Geust"}");
 }
 
-int calculateAge([int? year]) {
-  int currentyear = 2026;
+int calculateAge({required int? year}) {
+  int currentYear = 2026;
   if (year == null) {
     return 0;
   } else {
-    return currentyear - year;
+    return currentYear - year;
   }
 }
