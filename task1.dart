@@ -1,7 +1,3 @@
-import 'dart:developer';
-
-import 'Bank.dart';
-
 void main() {
   /* //task 1
   String name = "Abdullah";
@@ -207,14 +203,4 @@ void main() {
     print("target not found in the list");
 
     */
-
-  Bank b = Bank();
-
-  b.withDraw(200);
-  b.deposet(3000);
-  b.withDraw(200);
-  b.withDraw(3000);
-  b.withDraw(-300);
-
-  print(b.Blance);
 }

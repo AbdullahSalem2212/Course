@@ -1,9 +1,10 @@
 void main() {
-  print(calculateTotal(price: 2000, discount: 10, tax: 60));
-  print(calculateTotal(price: 2000, discount: 10, tax: 10));
-  print(calculateTotal(price: 2000, discount: 10, tax: 160));
+  print(calculateTotal(price: 1000));
+  print(calculateTotal(price: 1000, discount: 10));
+  print(calculateTotal(price: 1000, discount: 10, tax: 14));
   print(calculateTotal(price: 2000, discount: 101, tax: 60));
   print(calculateTotal(price: -1000, discount: 10, tax: 60));
+  print(calculateTotal(price: 1000, discount: 10, tax: 101));
 }
 
 double calculateTotal({
