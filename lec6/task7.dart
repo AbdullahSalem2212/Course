@@ -1,4 +1,4 @@
-import 'Product.dart';
+import 'product.dart';
 
 void main() {
   Product product1 = Product(name: "laptop", price: 15500.50, quantity: 2);

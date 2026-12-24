@@ -3,7 +3,7 @@ void main() {
 
   double average = calculateAverage(marks);
   double highest = getHighestMark(marks);
-  double lowest = getLowMark(marks);
+  double lowest = getLowestMark(marks);
   int passed = countPassedStudents(marks);
   int passedHighBar = countPassedStudents(marks, passMark: 75);
   print("Average $average");
@@ -16,7 +16,7 @@ void main() {
   print('\n--- Empty List Check ---');
   print('Average: ${calculateAverage(emptyMarks)}');
   print('Highest: ${getHighestMark(emptyMarks)}');
-  print('Lowest: ${getLowMark(emptyMarks)}');
+  print('Lowest: ${getLowestMark(emptyMarks)}');
   print('Passed: ${countPassedStudents(emptyMarks)}');
 }
 
@@ -45,7 +45,7 @@ double getHighestMark(List<double> marks) {
   return highest;
 }
 
-double getLowMark(List<double> marks) {
+double getLowestMark(List<double> marks) {
   if (marks.isEmpty) {
     return 0;
   }

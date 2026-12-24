@@ -26,6 +26,6 @@ double calculateTotal({
   }
   double discountAmount = price * (discount / 100);
   double priceAfterDiscount = price - discountAmount;
-  double taxamunt = priceAfterDiscount * (tax / 100);
-  return priceAfterDiscount + taxamunt;
+  double taxAmount = priceAfterDiscount * (tax / 100);
+  return priceAfterDiscount + taxAmount;
 }
