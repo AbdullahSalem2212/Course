@@ -11,11 +11,12 @@ class Student {
   }
 
   set grade(double grade) {
-    if (grade > 0 && grade < 100) {
+    if (grade >= 0 && grade <= 100) {
       _grade = grade;
-    } else
+    } else {
       print("Invalid Value");
-    _grade = 0;
+      return;
+    }
   }
 
   void displayInfo() {

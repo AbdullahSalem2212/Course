@@ -13,6 +13,11 @@ class Bankaccount {
   }
 
   double deposit(double amount) {
+    if (amount <= 0) {
+      print("Invalid deposit amount");
+      return _balance;
+    }
+
     _balance += amount;
     return _balance;
   }
@@ -20,6 +25,7 @@ class Bankaccount {
   double withDraw(double amount) {
     if (amount > _balance) {
       print("InValied");
+      return _balance;
     }
     _balance -= amount;
     return _balance;

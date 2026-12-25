@@ -5,14 +5,14 @@ class Employee5 {
   Employee5(this.name, this.employeeId, this._salary);
   double get salary => _salary;
   set salary(double value) {
+    if (value < 0) {
+      print("In Valied !");
+      return;
+    }
     _salary = value;
   }
 
   void displayInfo() {
-    if (_salary < 0) {
-      _salary = 0;
-      print("In Valied !");
-    }
     print("Name: $name | EmployeeId $employeeId |Salary: $_salary");
   }
 
